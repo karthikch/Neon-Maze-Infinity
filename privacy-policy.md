@@ -1,116 +1,120 @@
-PRIVACY POLICY
-App Name: Neon Maze Infinity Developer / Publisher: Aura Mind Developer Type: Independent Individual Developer Effective Date: 7 December 2026 Contact Email: karthikceo@auramindapps.com
+Privacy Policy – Neon Maze Infinity
+Effective Date: 7 December 2026 App Name: Neon Maze Infinity Developer: Aura Mind Developer Type: Individual Developer Country: India Contact Email: karthikceo@auramindapps.com
 1. Introduction
-Aura Mind ("Developer", "we", "us" or "our") respects your privacy.
-This Privacy Policy explains how Neon Maze Infinity ("App") handles information when you download, install or use the App.
-The App is designed to allow users to enjoy the game without creating an account or registering with us.
-However, certain information may be processed through advertising and cloud storage services to provide the App's functionality.
-2. Information We Collect and Process
-2.1 Account and Registration Information
-Neon Maze Infinity does not require users to create an account or provide personal registration details to play the game.
-We do not operate an in-app user registration or login system.
-2.2 Game Progress Information
-To provide gameplay functionality and synchronise progress between supported devices, the App may store and process information such as:
-Completed levels.
-Game scores.
-Virtual coin balances.
-Achievements and rewards.
-Game settings and preferences.
-Game progress and synchronisation information.
-App installation or device-related identifiers used for synchronisation.
-This information may be stored locally on your device and on cloud infrastructure used by Aura Mind.
-2.3 Advertising and Device Information
-The App uses Google AdMob to display advertisements.
-The Google Mobile Ads SDK may automatically collect or process certain information, including:
-IP address, which may be used to estimate general location.
-Advertising identifiers and other device identifiers.
-Advertisement interactions and viewing information.
-App interaction information, such as app launches and taps.
-Diagnostic information and performance data.
-Information required for advertising delivery, measurement and fraud prevention.
-The exact information processed may depend on the SDK version, device platform, advertising settings and applicable user consent choices.
-We do not operate a separate analytics SDK. However, Google AdMob may independently process certain interaction, diagnostic and performance information for its advertising and SDK-related purposes.
-3. How We Use Information
-Information handled through the App may be used for the following purposes:
-Saving and synchronising game progress.
-Maintaining game levels, scores and rewards.
-Providing the App's core functionality.
-Displaying and measuring advertisements.
-Preventing advertising fraud and misuse.
-Maintaining the security and reliability of the App.
-Responding to user support requests.
-Complying with applicable legal obligations.
-We do not use a separate analytics service to track gameplay behaviour.
-4. Advertising – Google AdMob
-The App uses Google AdMob, a third-party advertising service provided by Google.
-Google AdMob may use advertising identifiers, IP addresses, device information and advertisement interaction data to provide and measure advertisements.
-Depending on your location, consent choices and device settings, advertisements may be personalised or non-personalised.
-You may be presented with advertising consent or privacy choices where required by applicable law.
-For additional information about Google's data practices, please review:
+Welcome to Neon Maze Infinity, developed and published by Aura Mind.
+Your privacy is important to us. This Privacy Policy explains how Neon Maze Infinity collects, uses, stores, shares and protects information when you use our mobile application.
+By downloading or using the application, you acknowledge that you have read this Privacy Policy.
+2. Information We Collect
+Neon Maze Infinity does not require users to register with an email address, phone number or password. However, the application uses third-party services to provide cloud game progress and advertisements.
+Depending on your use of the application and the services enabled, the following information may be collected.
+2.1 Game Progress and Gameplay Information
+We collect and store game-related information to provide and maintain your gameplay experience. This may include:
+Completed levels and game progress
+Player scores and achievements
+Coins and in-game rewards
+Game settings and preferences
+Other gameplay information required to save and restore progress
+Some game information is stored locally on your device, while selected information is stored in Firebase Cloud Firestore to support cloud-based game progress.
+2.2 Firebase Anonymous Authentication
+The application uses Firebase Anonymous Authentication to identify players without requiring traditional registration or login credentials.
+Firebase generates a unique anonymous user identifier (UID) for the player. This identifier allows us to associate saved game progress with the relevant anonymous player account.
+Firebase services may also process technical information, such as IP addresses, Firebase Installation IDs and service-related identifiers, depending on the Firebase SDKs and features used by the application.
+2.3 Advertising Information
+The application uses Google AdMob to display advertisements.
+Depending on the advertising SDK version, device settings and configuration, Google AdMob may collect or process information such as:
+IP address and approximate location derived from it
+Advertising ID or other device identifiers
+Advertisement impressions and interactions
+App launches and product interactions
+Diagnostic and performance information
+Information relating to advertisements displayed to users
+This information may be used for advertising delivery, advertising measurement, fraud prevention, security and service improvement, as applicable to Google's services and your device settings.
+We do not use a separate third-party analytics SDK in the application.
+3. How We Use Your Information
+Information processed through the application and its service providers may be used for the following purposes:
+Save and maintain game progress.
+Associate cloud saves with anonymous player accounts.
+Restore game progress when supported by the player's account and device setup.
+Display advertisements through Google AdMob.
+Maintain application functionality and performance.
+Detect and prevent fraudulent or unauthorized activity.
+Troubleshoot technical issues and improve application reliability.
+Respond to privacy-related requests.
+We do not require users to provide their name, email address or phone number to play the game.
+4. Data Storage
+4.1 Local Storage
+Certain game information is stored locally on your device to maintain gameplay progress and preferences.
+Local data may be lost if you uninstall the application, clear its storage or reset your device.
+4.2 Firebase Cloud Firestore
+The application uses Google Firebase Cloud Firestore to store selected game progress and related information.
+Firebase Anonymous Authentication is used to associate saved information with a unique anonymous player UID.
+Cloud-stored information may include levels, scores, coins, achievements and game settings, depending on the information saved by the application.
+Firebase infrastructure may process and store information on servers located in different countries, subject to Google's infrastructure and service arrangements.
+Please note that anonymous authentication does not automatically guarantee recovery of game progress after an application reinstall, device reset or device change.
+5. Third-Party Services
+We use the following third-party services to operate and support the application.
+5.1 Google Firebase
+Firebase services used by the application include:
+Firebase Authentication – anonymous player identification.
+Cloud Firestore – cloud storage of selected game progress.
+Firebase may process technical information and identifiers required to provide these services.
+Firebase Privacy Information: https://firebase.google.com/support/privacy
+Firebase Privacy and Security: https://firebase.google.com/support/privacy/
+5.2 Google AdMob
+Google AdMob is used to display advertisements within the application.
+AdMob may collect and process device information, advertising identifiers, IP addresses, advertisement interactions and diagnostic information, depending on the SDK version and configuration.
 Google Privacy Policy: https://policies.google.com/privacy
-Google Advertising Technologies: https://policies.google.com/technologies/ads
-Google AdMob: https://support.google.com/admob/
-5. Cloud Storage and Game Synchronisation
-The App supports local and cloud-based storage of game progress.
-Information such as completed levels, scores, virtual coins, settings and related synchronisation identifiers may be transmitted to and stored on cloud infrastructure to support progress synchronisation.
-The App does not require a traditional user account for this functionality.
-Cloud synchronisation may depend on internet connectivity and the availability of the relevant infrastructure.
-Cloud-stored information may remain available after the App is removed from a device unless it is deleted through an available deletion mechanism or following a valid deletion request.
-For requests concerning cloud-stored game information, contact us at:
+Google AdMob information: https://support.google.com/admob/
+We do not use AdMob mediation, based on our current implementation.
+Third-party services process information according to their own privacy policies and terms.
+6. Data Sharing
+We do not sell users' personal information.
+Information may be shared with or processed by third-party service providers when necessary to operate the application.
+These providers include:
+Google Firebase: to provide anonymous authentication and cloud game-progress storage.
+Google AdMob: to provide, measure and support advertisements.
+These providers may process information for service delivery, security, fraud prevention, advertising and other purposes described in their respective privacy documentation.
+We may also disclose information where required by applicable law or where necessary to protect the security and integrity of our application.
+7. Advertising and Tracking
+The application displays advertisements using Google AdMob.
+Advertising identifiers and other device information may be processed by Google to support advertising services, subject to applicable device settings, consent requirements and SDK configuration.
+Where applicable, users may manage advertising preferences through their device settings.
+On Apple devices, if the application or its advertising configuration engages in tracking as defined by Apple's App Tracking Transparency framework, the appropriate permission will be requested before tracking-related access takes place.
+Displaying advertisements does not, by itself, mean that the application tracks users across other companies' apps and websites.
+8. Data Retention and Deletion
+We retain information for as long as necessary to provide the application's functionality, maintain cloud game progress, comply with legal obligations and resolve security or technical issues.
+Requesting deletion
+If you wish to request deletion of your anonymous player account and associated cloud game data, contact us at:
 karthikceo@auramindapps.com
-6. Sharing of Information
-Aura Mind does not sell users' personal information.
-Information may be processed or shared with service providers where necessary to operate the App, including:
-Google AdMob: For advertisement delivery, measurement, fraud prevention and related advertising services.
-Cloud infrastructure providers: For hosting, storing and synchronising game progress.
-These providers may process information in accordance with their own privacy policies, contractual arrangements and applicable legal requirements.
-Information may also be disclosed where required by law or where reasonably necessary to protect the security, rights or legitimate interests of users and the Developer.
-7. Data Retention
-We retain information only for as long as reasonably necessary for the purposes described in this Privacy Policy or as required by applicable law.
-Locally stored game progress generally remains on your device until you clear the App's data, uninstall the App or otherwise remove the stored information.
-Cloud-stored game progress may remain on the cloud infrastructure until it is deleted through the applicable deletion process or according to the retention practices of the relevant service providers.
-Third-party advertising information is retained according to Google's applicable data retention policies.
-8. Data Deletion and Privacy Requests
-You may contact us to request access to, correction of or deletion of personal information that we control, subject to applicable law.
-For cloud-stored game progress, please email us with the subject:
-Privacy Request – Neon Maze Infinity
-Email: karthikceo@auramindapps.com
-Please do not include passwords or unnecessary sensitive information in your request.
-We will review and respond to valid requests in accordance with applicable legal requirements.
-Information retained by third-party providers may also be subject to their independent deletion and retention procedures.
+Please include the application name and sufficient information to help us identify the relevant player data. Do not send passwords or other sensitive credentials.
+We will review and process valid deletion requests, subject to applicable legal requirements and any retention obligations of our service providers.
+Information held in backups or retained by third-party providers may remain subject to their respective retention and deletion practices.
+Deleting the application from your device may remove locally stored information, but it does not necessarily delete cloud-stored information or the associated Firebase anonymous account.
 9. Data Security
-We take reasonable measures to protect information handled through the App.
-These measures may include appropriate access controls and secure data transmission where supported by the relevant services.
-However, no method of electronic storage or transmission can be guaranteed to be completely secure.
+We take reasonable measures to protect information processed through the application.
+These measures include using established third-party services such as Firebase and HTTPS-based communication where supported by the services and application configuration.
+Access to cloud-stored game data should be restricted through Firebase Authentication and appropriately configured Firestore Security Rules.
+However, no method of electronic storage or internet transmission can be guaranteed to be completely secure. We cannot guarantee absolute security of information.
 10. Children's Privacy
-The App does not require children or other users to create an account or submit personal registration information.
-We do not knowingly collect personal information directly from children through an in-app registration process.
-The App may display advertisements through Google AdMob. Advertising settings, consent requirements and restrictions applicable to children and age-restricted audiences will be followed where required by applicable law and platform policies.
-Parents or guardians who have privacy concerns may contact us using the email address below.
+Neon Maze Infinity is a general-audience puzzle and maze game.
+We do not knowingly request or collect children's names, email addresses, phone numbers or other direct contact details for account registration.
+The application may use Firebase and Google AdMob, which can process technical and advertising-related information as described in this policy.
+Where required by applicable law or platform policies, appropriate age-related advertising restrictions and consent requirements must be followed.
+If you believe that information has been collected from a child in a manner that violates applicable privacy requirements, please contact us at karthikceo@auramindapps.com.
 11. International Data Processing
-Third-party services used by the App may process information on servers located in countries other than your country of residence.
-Where information is transferred internationally, such processing will be subject to applicable legal requirements and the relevant service providers' data protection practices.
-12. Your Privacy Rights
-Depending on your location and applicable law, you may have rights to:
-Request information about personal data processed about you.
-Request correction or deletion of personal data.
-Withdraw consent where processing is based on consent.
-Raise a privacy-related complaint.
-Request information about how your data is used and shared.
-To exercise applicable rights, please contact us using the details below.
-13. Third-Party Websites and Services
-The App may use third-party services that operate independently of Aura Mind.
-Their privacy practices are governed by their respective policies.
-Google Privacy Policy: https://policies.google.com/privacy
-Google Advertising: https://policies.google.com/technologies/ads
-We encourage users to review these policies.
-14. Changes to This Privacy Policy
-We may update this Privacy Policy when the App, its services or applicable legal requirements change.
-The updated version will be published with a revised effective date.
-Users are encouraged to review this Privacy Policy periodically.
-15. Contact and Grievance Requests
-For privacy-related questions, data requests or complaints, contact:
-Developer / Publisher: Aura Mind Email: karthikceo@auramindapps.com Country: India
-Please use the subject line:
-Privacy Request – Neon Maze Infinity
-We will review and respond to privacy-related requests in accordance with applicable law.
+Our third-party service providers, including Google Firebase and Google AdMob, may process information on servers located outside your country.
+As a result, information may be transferred to and processed in countries other than India, subject to the service providers' infrastructure, contractual arrangements and applicable laws.
+12. Your Privacy Choices
+Depending on your device, location and applicable laws, you may have options to:
+Manage advertising preferences through device settings.
+Reset or limit advertising identifiers where supported by your device.
+Request deletion of your anonymous player account and associated cloud game data.
+Contact us with questions about information processed through the application.
+13. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time to reflect changes in the application, third-party services, legal requirements or data-processing practices.
+Any updated version will be published through the relevant application store listing or another appropriate location.
+The effective date at the beginning of this document indicates when the latest version was published.
+14. Contact Information
+If you have questions, concerns or requests relating to this Privacy Policy or the information processed through Neon Maze Infinity, please contact:
+Developer: Aura Mind Developer Type: Individual Developer Country: India Email: karthikceo@auramindapps.com
+We will make reasonable efforts to respond to privacy-related requests.
