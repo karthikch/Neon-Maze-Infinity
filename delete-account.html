@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Maze Infinity — Account &amp; Data Deletion</title>
+  <style>
+    :root {
+      --bg: #06091A;
+      --card: #0D1326;
+      --cyan: #00F0FF;
+      --mint: #00F5D4;
+      --danger: #FF5252;
+      --text: #FFFFFF;
+      --muted: #B0B8D1;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 32px 18px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      background: rgba(0, 240, 255, 0.08);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--mint);
+    }
+    p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(0, 240, 255, 0.22);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-top: 20px;
+    }
+    .card.danger {
+      border-color: rgba(255, 82, 82, 0.4);
+    }
+    .card.danger h2 {
+      color: var(--danger);
+    }
+    ol, ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    strong {
+      color: var(--text);
+    }
+    a {
+      color: var(--mint);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: var(--cyan);
+      color: #06091A;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .cta-btn:hover {
+      opacity: 0.92;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">Neon Maze Infinity</span>
+    <h1>Account &amp; Data Deletion</h1>
+    <p>
+      This page explains how players of <strong>Neon Maze Infinity</strong> (developed by <strong>Aura</strong>)
+      can permanently delete their account and all associated online leaderboard data.
+    </p>
+
+    <div class="card">
+      <h2>Option 1: Delete Instantly Inside the App</h2>
+      <p>You can permanently delete your account at any time directly from the game:</p>
+      <ol>
+        <li>Open <strong>Neon Maze Infinity</strong> on your iOS or Android device.</li>
+        <li>Tap your <strong>Player Profile badge</strong> in the top-left corner of the home screen to open <strong>Runner Profile</strong>.</li>
+        <li>Scroll to the bottom of the dialog and tap <strong>DELETE ACCOUNT</strong>.</li>
+        <li>Tap <strong>DELETE PERMANENTLY</strong> to confirm.</li>
+      </ol>
+      <p style="margin-top: 12px; margin-bottom: 0;">
+        In-app deletion takes effect immediately.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Option 2: Request Deletion via Web / Email</h2>
+      <p>
+        If you have already uninstalled the app or cannot access your device, you can request manual deletion of your
+        online profile and leaderboard record by emailing our support team:
+      </p>
+      <p>
+        <strong>Support Email:</strong>
+        <a href="mailto:karthikkumar410@gmail.com?subject=Neon%20Maze%20Infinity%20-%20Account%20Deletion%20Request">
+          karthikkumar410@gmail.com
+        </a>
+      </p>
+      <p>Please include your <strong>Display Handle</strong> (for example, <code>MASK_RUNNER</code>) so we can locate and remove your record. Verified requests are processed within <strong>7 days</strong>.</p>
+      <a class="cta-btn" href="mailto:karthikkumar410@gmail.com?subject=Neon%20Maze%20Infinity%20-%20Account%20Deletion%20Request&body=Please%20delete%20my%20Neon%20Maze%20Infinity%20account%20and%20leaderboard%20data.%0A%0ADisplay%20Handle%3A%20">
+        Request Data Deletion by Email
+      </a>
+    </div>
+
+    <div class="card danger">
+      <h2>What Data Is Deleted vs. Retained</h2>
+      <ul>
+        <li><strong>Permanently Deleted:</strong> Your anonymous Firebase Authentication account ID, custom Display Handle, selected Mask Emblem, online leaderboard score, and local device save progress.</li>
+        <li><strong>Retained Data:</strong> None. No personal profile or gameplay records are retained after deletion is completed.</li>
+        <li><strong>Third-Party Ad Logs:</strong> Anonymous, aggregated advertising diagnostics processed by Google AdMob are governed by Google's data retention policies and are not linked to your game account.</li>
+      </ul>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Neon Maze Infinity</span>
+      <span>
+        <a href="./privacy-policy.html">Privacy Policy</a> &bull;
+        <a href="./terms-of-service.html">Terms of Service</a> &bull;
+        <a href="./support.html">Support</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
